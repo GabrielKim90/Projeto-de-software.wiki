@@ -1,0 +1,5 @@
+![Caso De Uso](https://user-images.githubusercontent.com/64610135/135735842-97449a81-8071-448c-9f68-d1838a5a869b.png)
+![Especificacao de caso de uso](https://user-images.githubusercontent.com/64610135/135735851-8a9f36b7-9d1a-49e2-8927-6db9c9f601c8.png)
+![Fluxo principal](https://user-images.githubusercontent.com/64610135/135735855-e7be3fc9-96c1-4061-a244-7f87e4df10d1.png)
+![Fluxo alternativo 1](https://user-images.githubusercontent.com/64610135/135735863-07f6f719-b313-46ec-b5c6-95524b3a6360.png)
+![Fluxo alternativo 2](https://user-images.githubusercontent.com/64610135/135735866-1f2f0724-266a-4733-a6e0-9fbd517026d6.png)
